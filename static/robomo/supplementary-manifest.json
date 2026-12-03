@@ -1,0 +1,128 @@
+[
+  {
+    "source": "A kneeling person stands up and kneels back on one.mp4",
+    "slug": "kneel",
+    "category": "text",
+    "title": "A kneeling person stands up and kneels back on one"
+  },
+  {
+    "source": "A person is dancing with arms up\\A person is dancing with arms up.-1(1).mp4",
+    "slug": "supp-02",
+    "category": "text",
+    "title": "A person is dancing with arms up — Take 2"
+  },
+  {
+    "source": "A person is dancing with arms up\\A person is dancing with arms up.-1.mp4",
+    "slug": "supp-03",
+    "category": "text",
+    "title": "A person is dancing with arms up"
+  },
+  {
+    "source": "A person jogs in place then returns to a standing\\A person jogs in place then returns to a standing-1.mp4",
+    "slug": "supp-04",
+    "category": "text",
+    "title": "A person jogs in place then returns to a standing"
+  },
+  {
+    "source": "a person jogs in place then returns to a standing position. (3).MOV",
+    "slug": "jog",
+    "category": "text",
+    "title": "a person jogs in place then returns to a standing position."
+  },
+  {
+    "source": "a person performing a right handed straight punch\\a person performing a right handed straight punch.-1.mp4",
+    "slug": "supp-06",
+    "category": "text",
+    "title": "a person performing a right handed straight punch"
+  },
+  {
+    "source": "Breaking\\Breaking-1.mp4",
+    "slug": "supp-07",
+    "category": "music",
+    "title": "Breaking"
+  },
+  {
+    "source": "House\\House-1.mp4",
+    "slug": "supp-08",
+    "category": "music",
+    "title": "House"
+  },
+  {
+    "source": "House(2)\\House(2)-1.mp4",
+    "slug": "supp-09",
+    "category": "music",
+    "title": "House — Take 2"
+  },
+  {
+    "source": "LA Hip-hop\\LA Hip-hop-1.mp4",
+    "slug": "supp-10",
+    "category": "music",
+    "title": "LA Hip-hop"
+  },
+  {
+    "source": "LA Hip-hop(2)\\LA Hip-hop(2)-1.mp4",
+    "slug": "supp-11",
+    "category": "music",
+    "title": "LA Hip-hop — Take 2"
+  },
+  {
+    "source": "Locking\\Locking-1.mp4",
+    "slug": "supp-12",
+    "category": "music",
+    "title": "Locking"
+  },
+  {
+    "source": "Middle Hip-hop\\Middle Hip-hop-1.mp4",
+    "slug": "supp-13",
+    "category": "music",
+    "title": "Middle Hip-hop"
+  },
+  {
+    "source": "Street Jazz\\Street Jazz-1.mp4",
+    "slug": "supp-14",
+    "category": "music",
+    "title": "Street Jazz"
+  },
+  {
+    "source": "this person bends forward as if to bow\\this person bends forward as if to bow.-1.mp4",
+    "slug": "supp-15",
+    "category": "text",
+    "title": "this person bends forward as if to bow"
+  },
+  {
+    "source": "twirling with the arms loosely tuck in while going\\twirling with the arms loosely tuck in while going-1.mp4",
+    "slug": "supp-16",
+    "category": "text",
+    "title": "twirling with the arms loosely tuck in while going"
+  },
+  {
+    "source": "Waacking\\Waacking-1.mp4",
+    "slug": "supp-17",
+    "category": "music",
+    "title": "Waacking"
+  },
+  {
+    "source": "Walks forward, turns around, and walks back\\Walks forward, turns around, and walks back.-1.mp4",
+    "slug": "supp-18",
+    "category": "text",
+    "title": "Walks forward, turns around, and walks back"
+  },
+  {
+    "source": "Walks forward, turns around, and walks back. (2).MOV",
+    "slug": "walk",
+    "category": "text",
+    "title": "Walks forward, turns around, and walks back.  — Take 2"
+  },
+  {
+    "source": "文本长时序.mp4",
+    "slug": "long-text",
+    "category": "long-text",
+    "title": "Long-Horizon Text-to-Motion"
+  },
+  {
+    "source": "音乐长时序\\音乐长时序-1.mp4",
+    "slug": "supp-21",
+    "category": "long-music",
+    "title": "Long-Horizon Music-to-Dance"
+  }
+]
