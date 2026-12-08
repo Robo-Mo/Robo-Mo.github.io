@@ -14,3 +14,5 @@
 
 /* Match visualization descriptions to the heading and figure edges. */
 #visualizations .visualization > p { width: 100%; max-width: none; margin: 15px 0; text-align: justify; text-justify: inter-word; }
+
+#world-model-accuracy figure > a { width: 66.6667%; margin: 0 auto; }
