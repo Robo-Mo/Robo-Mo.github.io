@@ -2,7 +2,7 @@
 .section-intro{text-align:center}.long-demo{margin:32px 0 50px}.long-demo h3{text-align:center}.grid article{margin-bottom:20px}.grid h3{font-size:18px}.links{gap:18px}@media(max-width:900px){.links{gap:10px;font-size:13px}}
 
 /* Abstract and visualization descriptions share width and alignment. */
-#abstract p, #visualizations .visualization > p {
+#abstract p {
     width: auto;
     max-width: 920px;
     margin: 15px auto;
@@ -11,3 +11,6 @@
 }
 
 .visualization{margin:36px 0 56px}.visualization:last-child{margin-bottom:0}.visualization h3{color:#147e8e}.visualization figure{scroll-margin-top:110px}.visualization figure a{display:block}.visualization figure img{display:block;width:100%;height:auto}.visualization figure a:focus-visible{outline:3px solid #147e8e;outline-offset:5px}
+
+/* Match visualization descriptions to the heading and figure edges. */
+#visualizations .visualization > p { width: 100%; max-width: none; margin: 15px 0; text-align: justify; text-justify: inter-word; }
